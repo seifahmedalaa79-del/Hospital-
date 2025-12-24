@@ -1,0 +1,34 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="#BE996D"
+>
+  <defs>
+    <clipPath>
+      <rect
+        width="24"
+        height="24"
+      />
+    </clipPath>
+  </defs>
+  <g
+
+    clip-path="url(#clip-path)"
+  >
+    <g>
+      <path
+
+        d="M24,0H0V24H24Z"
+        fill="none"
+      />
+      <path
+
+        d="M4.786,15.26l2.54-.29a1.991,1.991,0,0,1,1.64.57l1.84,1.84a15.045,15.045,0,0,0,6.59-6.59l-1.85-1.85a1.991,1.991,0,0,1-.57-1.64l.29-2.52a2,2,0,0,1,1.99-1.77h1.73a1.985,1.985,0,0,1,2,2.07A16.992,16.992,0,0,1,5.1,20.97a1.985,1.985,0,0,1-2.07-2V17.24A1.982,1.982,0,0,1,4.786,15.26Z"
+        transform="translate(-0.016)"
+      />
+    </g>
+  </g>
+</svg>

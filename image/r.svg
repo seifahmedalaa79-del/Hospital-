@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="96" viewBox="0 0 107 96">
+  <g id="Group_14571" data-name="Group 14571" transform="translate(-142 -1218.145)">
+    <ellipse id="Ellipse_4400" data-name="Ellipse 4400" cx="33.5" cy="34" rx="33.5" ry="34" transform="translate(182 1237.145)" fill="#BE996D" opacity="0.2"/>
+    <circle id="Ellipse_4401" data-name="Ellipse 4401" cx="19.5" cy="19.5" r="19.5" transform="translate(170 1218.145)" fill="#BE996D" opacity="0.2"/>
+    <circle id="Ellipse_4399" data-name="Ellipse 4399" cx="42.5" cy="42.5" r="42.5" transform="translate(142 1229.145)" fill="#BE996D"/>
+    <g id="Group_14572" data-name="Group 14572" transform="translate(-7.5 -355.288)">
+      <path id="Path_22485" data-name="Path 22485" d="M.431,11.8a31.176,31.176,0,0,0,14.259,8.54,31.176,31.176,0,0,0,16.62,0A31.177,31.177,0,0,0,45.569,11.8a1.534,1.534,0,0,0,0-2.132,31.179,31.179,0,0,0-45.138,0A1.534,1.534,0,0,0,.431,11.8Zm14.9-1.073a7.675,7.675,0,1,1,2.248,5.419A7.67,7.67,0,0,1,15.333,10.725Z" transform="translate(215 1637.659) rotate(180)" fill="#fff"/>
+      <path id="Path_22486" data-name="Path 22486" d="M4.6,0A4.6,4.6,0,1,0,7.853,1.347,4.6,4.6,0,0,0,4.6,0Zm0,6.133a1.533,1.533,0,1,1,1.084-.449A1.532,1.532,0,0,1,4.6,6.133Z" transform="translate(196.6 1631.533) rotate(180)" fill="#fff"/>
+      <path id="Path_22487" data-name="Path 22487" d="M0,0H3.067V6.133H0Z" transform="translate(193.533 1646.866) rotate(180)" fill="#fff"/>
+      <path id="Path_22488" data-name="Path 22488" d="M0,0H3.067V6.133H0Z" transform="translate(193.533 1613.133) rotate(180)" fill="#fff"/>
+      <path id="Path_22489" data-name="Path 22489" d="M0,2.169,2.169,0,6.506,4.337,4.337,6.506Z" transform="translate(184.518 1614.851) rotate(180)" fill="#fff"/>
+      <path id="Path_22490" data-name="Path 22490" d="M0,4.337,4.337,0,6.506,2.168,2.169,6.506Z" transform="translate(207.518 1614.852) rotate(180)" fill="#fff"/>
+      <path id="Path_22491" data-name="Path 22491" d="M0,4.337,4.337,0,6.506,2.169,2.169,6.506Z" transform="translate(184.518 1645.519) rotate(180)" fill="#fff"/>
+      <path id="Path_22492" data-name="Path 22492" d="M0,2.169,2.169,0,6.506,4.337,4.337,6.506Z" transform="translate(205.985 1645.519) rotate(180)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,270 @@
+*{
+    margin:0px;
+    font-family: sans-serif;
+    color:black;
+    text-decoration: none;
+    list-style-type: none;
+}
+header{
+    border-bottom: 2px black solid;
+    padding: 19px 15px 30px 4px;
+    position: fixed;
+    background: white;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.logoH1{
+    float: right;
+    width: 145px;
+}
+ul,li{
+    display: inline;
+    font-size: 16px;
+    font-weight: 900;
+    margin-right: 31px;
+    color: rebeccapurple;
+}
+.imageH1{
+    margin-top: 106px;
+}
+.DH1,.DH2{
+    width: 452px;
+    display: inline-table;
+    background: white;
+    box-shadow: 5px -2px 7px 0px #858080;
+    height: 199px;
+    margin: 8px 0 0 52px;
+}
+.H2{
+    margin: 18px 0 14px 0;
+}
+.logoH2{
+    float: left;
+    margin: 36px 0 0 11px;
+}
+.center{
+    justify-content: center;
+    display: flex;
+}
+.stores{
+    width: 421px;
+    margin: 30px 0;
+}
+.h3{
+    font-size: 43px;
+    font-weight: 900;
+    border-bottom: 2px solid orange;
+    float: right;
+}
+.news{
+    width: 501px;
+}
+.h4{
+    float: right;
+    margin: 0 0 0 163px;
+    background-color: white;
+}
+.imageH2{
+    width: 207px;
+    float: left;
+    margin: 0 39px 19px 0;
+}
+.pH1{
+    color:green;
+    background-color: yellow;
+}
+#form{
+    display: none;
+}
+.upS1{
+    margin: 123px 0 0 0;
+    float: right;
+}
+.imporatac{
+    width: 354px;
+    border-bottom: 1px solid #0000003b;
+    margin-bottom: 23px;
+    padding: 7px 0px 58px 0;
+}
+.logoS1_1 {
+    float: right;
+    margin: -29px 0 0 0;
+}
+.pS1_1{
+    float: right;
+    margin: 67px -55px 0 -53px;
+    color: brown;
+    font-size: 19px;
+    font-weight: 900;
+}
+.h2S1{
+    margin: 9px 0 24px 147px;
+    border-bottom: 2px solid orange;
+    width: 119px;
+}
+.s1{
+    justify-content: center;
+    display: flex;
+}
+.image_importac{
+    margin: -463px 0 0 -121px;
+}
+.DS1{
+    background: #8f622d;
+    width: 102px;
+    margin: 35px 0 -30px -49px;
+    padding: 6px 2px 12px 21px;
+    border-radius: 46%;
+}
+.logoS1_2{
+    width: 37px;
+    margin: 0 0 0 19px;
+}
+.h3_S1{
+    margin-left: 18px;
+}
+.spanS1_2{
+    font-size: 17px;
+    font-weight: 900;
+}
+.c{
+    text-align: right;
+    margin-top: 106px;
+    margin-left:150px;
+    padding-right: 9px;
+    background-color: wheat;
+}
+#Q{
+    background-color: #8f8c8c;
+    height: 32px;
+    padding: 13px 27px 7px 0px;
+    border-radius: 9px;
+    border-bottom: 2px dotted black;
+    margin-bottom: 7px;
+}
+#Q_1{
+    float: right;
+    font-size: 20px;
+    color: honeydew;
+    font-weight: 900;
+}
+#qtext{
+    font-size: 18px;
+    display: none;
+}
+.sectionh{
+    margin: 116px 0 0 0;
+    text-align: right;
+}
+label{
+    font-size: 19px;
+    font-weight: 800;
+}
+.sectionH{
+    padding: 6px 4px;
+    text-align: right;
+    width: 169px;
+    background: #232940;
+    color: #ffffff40;
+    font-size: 17px;
+}
+#submit1{
+    padding: 4px 10px;
+    background: black;
+    color: white;
+}
+.sh44{
+    margin: 12px 0 111px 0;
+    border-bottom: 1px solid black;
+    height: 260px;
+}
+.h4sh,.psh{
+    text-align: right;
+}
+.image_s9{
+    float: right;
+}
+.M2_S5 {
+    height: 97px;
+    text-align: right;
+    width: 298px;
+    float: right;
+    display: block;
+    margin: 0 0 50px 0;
+}
+.image_M1 {
+    float: right;
+    width: 150px;
+}
+.up11{
+    float: right;
+    width: 200px;
+    padding: 0 28px 0 0;
+}
+.M3_S5{
+float: left;
+width: 448px;
+margin: 3px 0 11px 0;
+text-align: right;
+}
+img.image_M2{
+    float: right;
+    width: 103px;
+}
+.M4_S5{
+    margin: 146% 0 0 0;
+    text-align: left;
+}
+.vidioS1{
+    display: block;
+    margin: 114px 0 0 0;
+}
+.textS1ll{
+    width: 329px;
+    float: right;
+}
+.imageS11{
+    display: inline;
+    float: right;
+}
+.h1S11{
+    float: right;
+    margin: 27px 29px 32px 135px;
+    border-bottom: 3px solid #1e2f0d;
+}
+.e{
+    display: inline-block;
+    background: #e3dacf;
+    padding: 20px 31px 27px 31px;
+    text-align: center;
+    border-radius: 23px;
+    margin: 45px -2px -73px 83px;
+}
+.doctors_S {
+    display: inline-block;
+}
+.doctors_image{
+    width: 221px;
+}
+.map{
+    border: 2px solid black;
+    width: 607px;
+    margin: 0 0 34px 0;
+}
+@media screen and (max-width: 915px) {
+    li{
+        margin-right: 22px;
+    }
+    .DH1,.DH2{
+        width:355px;
+        margin:8px 0 0 43px ;
+    }
+    .imageH1{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 831px){
+    li{
+        margin-right: 10px;
+    }
+}
